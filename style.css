@@ -1,13 +1,123 @@
-.nav{
-    list-style-type: none;
-    background-color: rgb(211, 224, 235);
-    color: rgb(149, 88, 88);
-    padding: 0;
-    margin: 0;
-    
-
+/* Reset بسيط */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-ul li{
-    display: inline-block ;
-    margin-right: 20px;
+
+/* خلفية عامة */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+}
+
+/* شريط النافبار */
+.nav {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  padding: 15px 30px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.nav li {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nav li:hover {
+  color: #ffd369;
+}
+
+/* تصميم الاستمارة */
+form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* العناوين */
+form label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* الحقول */
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[type="date"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  transition: 0.3s;
+  margin-bottom: 10px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 8px rgba(37, 117, 252, 0.3);
+  outline: none;
+}
+
+/* الراديو */
+form input[type="radio"] {
+  margin-right: 6px;
+}
+
+form input[type="file"] {
+  margin-top: 8px;
+}
+
+/* زرار الإرسال */
+form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 117, 252, 0.3);
+}
+
+/* textarea */
+form textarea {
+  resize: none;
 }
