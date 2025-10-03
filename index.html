@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mahmoud abdallah </title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav">   
+<ul >
+   
+        <li> home</li>
+        <li>about</li>
+        <li>contact</li>
+        
+
+    </ul> </div>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; direction: ltr; }
+    label { display:block; margin-bottom:8px; font-weight:600; }
+    select, button { padding:8px 10px; font-size:16px; }
+    .output { margin-top:16px; color:#333; }
+  </style>
+
+   
+  
+<form action="/submit" method="post" novalidate>
+ <label for="name">Full name</label>
+ <input id="name" name="name" type="text" required placeholder="Your name" />
+ <label for="email">Email</label>
+ <input id="email" name="email" type="email" required />
+ <br><br>
+ <label for="age">Age</label>
+ <input id="age" name="age" type="number" min="0" max="120" />
+ <label for="birth">Birthday</label>
+ <input id="birth" name="birth" type="date" />
+  <br><br>
+ <label>Gender</label>
+ <input type="radio" id="opt1" name="choice" value="1" checked /><label for="opt1">Male</label>
+ <input type="radio" id="opt2" name="choice" value="2" /><label for="opt2">Female</label>
+ <input type="radio" id="opt3" name="choice" value="3" /><label for="opt3">Other</label>
+ <br><br>
+ <label for="colors">Favorite colors</label>
+ <select id="colors" name="colors" aria-placeholder="chose color" required>
+ <option value="red">Red</option>
+ <option value="green">Green</option>
+ </select>
+ <br><br>
+ <label for="message">write abpot your self </label>
+ <textarea id="message" name="message" rows="4"></textarea>
+ <input type="file" name="avatar" accept="image/*" />
+ <br><br>
+ <button type="submit">Send</button>
+</form>
+    
+</body>
+</html>
